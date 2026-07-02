@@ -1,0 +1,27 @@
+// Scanner 등록(위치 지정)
+import java.util.Scanner;
+
+
+
+public class ScannerTest {
+	
+	public static void main(String[] args) {
+		
+		//Scanner 사용준비
+		Scanner sc = new Scanner(System.in);
+		
+		//화면에 안내 메세지 표시
+		System.out.print("아무거나 입력: ");
+		
+		//키보드로 입력받기
+		String data = sc.nextLine();
+		
+		//입력받은 값 출력
+		System.out.println(data);
+		
+		//Scanner 사용완료
+		sc.close();
+		
+	}
+	
+}
